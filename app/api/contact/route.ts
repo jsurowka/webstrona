@@ -20,11 +20,11 @@ export async function POST(request: Request) {
     const cleanMessage = message.trim();
     const cleanPackage = packageName.trim();
     if (!cleanName || cleanName.length > 100 || /[\r\n]/.test(cleanName) || cleanEmail.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail) || !cleanMessage || cleanMessage.length > 5000 || !projectTypes.has(projectType) || cleanPackage.length > 100 || /[\r\n]/.test(cleanPackage)) return invalid();
-    const { RESEND_API_KEY, RESEND_FROM_EMAIL } = process.env;
-    if (!RESEND_API_KEY || !RESEND_FROM_EMAIL) return NextResponse.json({ error: 'Poczta nie jest skonfigurowana.' }, { status: 503 });
+    const { REMAIL, RESEND_FROM_EMAIL } = process.env;
+    if (!REMAIL || !RESEND_FROM_EMAIL) return NextResponse.json({ error: 'Poczta nie jest skonfigurowana.' }, { status: 503 });
     const response = await fetch('https://api.resend.com/emails', {
       method: 'POST',
-      headers: { Authorization: `Bearer ${RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+      headers: { Authorization: `Bearer ${REMAIL}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ from: RESEND_FROM_EMAIL, to: ['oferta@web-boost.pl'], reply_to: cleanEmail, subject: 'Zapytanie ze strony Web-Boost', text: `Imię i nazwisko: ${cleanName}\nE-mail: ${cleanEmail}\nRodzaj projektu: ${projectType}\nWybrany temat: ${cleanPackage || 'Nie podano'}\n\n${cleanMessage}` }),
       signal: AbortSignal.timeout(15000),
     });
