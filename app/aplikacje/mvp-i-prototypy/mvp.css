@@ -1,0 +1,5 @@
+.mvp-service .pwa-window-grid i:first-child { background:#00ade1; animation:mvp-highlight 5s ease-in-out infinite; }
+.mvp-service .pwa-window-grid i:last-child { background:#b9dbe5; }
+@keyframes mvp-highlight { 50% { background:#b4dce8; } }
+.motion-root[data-motion="paused"] .mvp-service .pwa-window-grid i { animation-play-state:paused; }
+@media (prefers-reduced-motion: reduce) { .mvp-service .pwa-window-grid i { animation:none; } }

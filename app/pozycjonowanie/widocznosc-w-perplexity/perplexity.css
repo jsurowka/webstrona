@@ -1,0 +1,4 @@
+.perplexity-service .automation-node-active { box-shadow:0 0 0 4px #aee4f244; animation:perplexity-pulse 5s ease-in-out infinite; }
+@keyframes perplexity-pulse { 50% { box-shadow:0 0 0 9px #aee4f222; } }
+.motion-root[data-motion="paused"] .perplexity-service .automation-node-active { animation-play-state:paused; }
+@media (prefers-reduced-motion: reduce) { .perplexity-service .automation-node-active { animation:none; } }

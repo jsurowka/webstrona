@@ -1,0 +1,4 @@
+.saas-service .booking-badge { animation:saas-badge 6s ease-in-out infinite; }
+@keyframes saas-badge { 50% { transform:translateY(-7px); } }
+.motion-root[data-motion="paused"] .saas-service .booking-badge { animation-play-state:paused; }
+@media (prefers-reduced-motion: reduce) { .saas-service .booking-badge { animation:none; } }

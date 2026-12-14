@@ -1,0 +1,7 @@
+.dashboard-card { border:1px solid #a9cbd7; background:#e1f0f4; box-shadow:10px 10px 0 #c9e2ea; }
+.dashboard-card-top { display:flex; align-items:center; gap:8px; padding:10px; color:#1889ad; border-bottom:1px solid #b7d4de; }
+.dashboard-card-top span { color:#3e6578; font-size:.65rem; font-weight:700; }
+.dashboard-card-body { min-height:150px; display:grid; grid-template-rows:auto 1fr; gap:18px; padding:14px; }
+.dashboard-card-lines { display:grid; gap:6px; }.dashboard-card-lines i { width:80%; height:5px; background:#a8ccd9; }.dashboard-card-lines i:last-child { width:50%; }
+.dashboard-card-bars { display:flex; align-items:end; gap:7px; border-bottom:1px solid #9fc2cf; }.dashboard-card-bars i { flex:1; height:40%; background:#9bc9d9; }.dashboard-card-bars i:nth-child(2) { height:65%; }.dashboard-card-bars i:nth-child(3) { height:50%; }.dashboard-card-bars i:nth-child(4) { height:85%; background:#13aada; }.dashboard-card-bars i:nth-child(5) { height:68%; }
+@media (max-width:560px) { .dashboard-card-body { min-height:120px; padding:10px; gap:12px; }.dashboard-card-bars { gap:4px; }.dashboard-card-top span { font-size:.58rem; } }

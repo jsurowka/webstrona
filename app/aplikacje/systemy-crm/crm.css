@@ -1,0 +1,7 @@
+.crm-board { border:1px solid #a9cbd7; background:#e1f0f4; box-shadow:10px 10px 0 #c9e2ea; }
+.crm-board-top { display:flex; align-items:center; gap:8px; padding:10px; color:#1889ad; border-bottom:1px solid #b7d4de; }
+.crm-board-top span { color:#3e6578; font-size:.65rem; font-weight:700; }
+.crm-board-columns { min-height:150px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; padding:18px 10px; }
+.crm-board-columns div { display:grid; align-content:start; gap:7px; padding:5px; background:#d0e7ee; }
+.crm-board-columns i { height:6px; background:#6baac0; }.crm-board-columns b { height:23px; background:#f7fbfc; border:1px solid #b7d4de; }.crm-board-columns div:nth-child(2) b:first-of-type { border-left:3px solid #13aada; }
+@media (max-width:560px) { .crm-board-columns { min-height:120px; padding:12px 6px; gap:3px; }.crm-board-columns div { padding:3px; }.crm-board-top span { font-size:.58rem; } }

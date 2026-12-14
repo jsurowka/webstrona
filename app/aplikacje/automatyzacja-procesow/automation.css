@@ -1,0 +1,12 @@
+.automation-visual { position:relative; min-height:420px; display:flex; align-items:center; justify-content:center; }
+.automation-panel { width:80%; max-width:440px; position:relative; background:#edf6f8; border:1px solid #a7c7d2; box-shadow:14px 14px 0 #c6e1e9,0 25px 55px #18394a25; transform:rotate(-3deg); }
+.automation-bar { height:32px; display:flex; gap:5px; align-items:center; padding:0 12px; background:#0b283b; color:#b9dbe8; }.automation-bar i { width:5px; height:5px; border-radius:50%; background:#35c2e9; }.automation-bar span { margin-left:auto; font-size:.55rem; font-weight:700; letter-spacing:.12em; }
+.automation-flow { padding:24px 30px; }.automation-node { display:flex; align-items:center; gap:14px; padding:13px 15px; background:#f9fcfd; border:1px solid #b5d3dd; color:#188fb8; }.automation-node-active { background:#e2f5fa; border-color:#4ac3e6; }.automation-node div { display:grid; gap:3px; }.automation-node small { color:#598294; font-size:.55rem; font-weight:700; letter-spacing:.1em; }.automation-node strong { color:#0a283c; font-size:.85rem; }
+.automation-connector { height:28px; width:1px; margin-left:28px; background:#6bbbd2; position:relative; }.automation-connector i { position:absolute; width:6px; height:6px; left:-2px; top:0; border-radius:50%; background:#00b4e8; animation:automation-flow 3s ease-in-out infinite; }.automation-connector:nth-of-type(4) i { animation-delay:-1.5s; }
+.automation-accent { position:absolute; width:15px; height:15px; background:#00b5e8; animation:automation-float 5s ease-in-out infinite; }.automation-accent-one { left:7%; top:13%; }.automation-accent-two { right:5%; bottom:13%; animation-delay:-2.5s; }
+@keyframes automation-flow { 0% { transform:translateY(0); opacity:0; } 20% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(23px); opacity:0; } }
+@keyframes automation-float { 50% { transform:translateY(10px); opacity:.5; } }
+.motion-root[data-motion="paused"] .automation-visual * { animation-play-state:paused; }
+@media (prefers-reduced-motion: reduce) { .automation-visual * { animation:none; } }
+@media (max-width:767px) { .automation-visual { min-height:350px; }.automation-panel { width:85%; }.automation-flow { padding:20px; } }
+@media (max-width:390px) { .automation-visual { min-height:320px; }.automation-node { padding:10px; }.automation-flow { padding:17px; } }

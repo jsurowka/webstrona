@@ -1,0 +1,7 @@
+.client-panel-card { border:1px solid #a9cbd7; background:#e1f0f4; box-shadow:10px 10px 0 #c9e2ea; }
+.client-panel-card-top { display:flex; align-items:center; gap:8px; padding:10px; color:#1889ad; border-bottom:1px solid #b7d4de; }
+.client-panel-card-top span { color:#3e6578; font-size:.65rem; font-weight:700; }
+.client-panel-card-body { min-height:150px; display:grid; align-content:center; gap:8px; padding:14px; }
+.client-panel-card-body div { display:flex; align-items:center; gap:7px; padding:8px; color:#1889ad; background:#f7fbfc; border:1px solid #b7d4de; }
+.client-panel-card-body span { color:#3e6578; font-size:.62rem; font-weight:700; overflow-wrap:anywhere; }
+@media (max-width:560px) { .client-panel-card-body { min-height:120px; padding:8px; gap:5px; }.client-panel-card-body div { padding:5px; gap:4px; }.client-panel-card-body svg { width:14px; height:14px; flex:none; }.client-panel-card-body span,.client-panel-card-top span { font-size:.55rem; } }

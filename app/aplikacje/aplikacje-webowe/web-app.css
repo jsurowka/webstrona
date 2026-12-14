@@ -1,0 +1,6 @@
+.webapp-tiles { display:grid; grid-template-columns:repeat(2,1fr); gap:7px; }
+.webapp-tiles i { min-height:30px; border:1px solid #a9cbd7; background:#c5e1e9; }
+.webapp-tiles i:nth-child(2) { background:#13aada; animation:webapp-tile 5s ease-in-out infinite; }
+@keyframes webapp-tile { 50% { background:#83c9df; } }
+@media (prefers-reduced-motion: reduce) { .webapp-tiles i { animation:none; } }
+[data-motion="paused"] .webapp-tiles i { animation-play-state:paused; }

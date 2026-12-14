@@ -1,0 +1,4 @@
+.local-seo-service .automation-node-active { box-shadow:0 0 0 4px #aee4f244; animation:local-seo-pulse 5s ease-in-out infinite; }
+@keyframes local-seo-pulse { 50% { box-shadow:0 0 0 9px #aee4f222; } }
+.motion-root[data-motion="paused"] .local-seo-service .automation-node-active { animation-play-state:paused; }
+@media (prefers-reduced-motion: reduce) { .local-seo-service .automation-node-active { animation:none; } }
